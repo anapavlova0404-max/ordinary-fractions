@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обыкновенные дроби — урок математики, 5 класс</title>
+    
+    <!-- MathJax для формул -->
+    <script>
+        MathJax = {
+            tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Обыкновенные дроби</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Главная</a></li>
+                    <li><a href="#theory">Теория</a></li>
+                    <li><a href="#rules">Правила</a></li>
+                    <li><a href="tasks.html">Задания</a></li>
+                    <li><a href="#test">Тест</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section>
+                <h2>Введение в тему</h2>
+                <p>Обыкновенные дроби — одна из важнейших тем школьного курса математики, с которой ученики впервые встречаются в 5 классе. В реальной жизни мы постоянно сталкиваемся с ситуациями, когда целое нужно разделить на равные части: разрезать пирог, отмерить ингредиент для рецепта, рассчитать время или расстояние. Именно для записи таких долей и используются дроби. Понимание этой темы служит фундаментом для изучения десятичных дробей, процентов, отношений и пропорций, а в старших классах — алгебраических выражений и рациональных уравнений.</p>
+            </section>
+
+            <section id="theory">
+                <h2>Ключевые понятия</h2>
+                <p>Обыкновенная дробь — это запись вида $\dfrac{a}{b}$, где $a$ — числитель, а $b$ — знаменатель. Дробная черта заменяет знак деления и показывает, что мы берём несколько равных частей от целого.</p>
+                <ul>
+                    <li><strong>Знаменатель</strong> — число под чертой. Оно показывает, на сколько равных частей разделили целое.</li>
+                    <li><strong>Числитель</strong> — число над чертой. Оно показывает, сколько таких частей взяли.</li>
+                    <li><strong>Правильная дробь</strong> — дробь, у которой числитель меньше знаменателя (например, $\dfrac{3}{7}$). Она всегда меньше единицы.</li>
+                    <li><strong>Неправильная дробь</strong> — дробь, у которой числитель больше или равен знаменателю (например, $\dfrac{9}{4}$). Она больше или равна единице.</li>
+                    <li><strong>Смешанное число</strong> — запись, состоящая из целой части и дробной (например, $2\,\dfrac{1}{4}$).</li>
+                </ul>
+                <p><strong>Основное свойство дроби:</strong> если числитель и знаменатель умножить или разделить на одно и то же натуральное число, значение дроби не изменится. Например:</p>
+                <p class="formula-block">$$\frac{2}{3} = \frac{4}{6} = \frac{8}{12}$$</p>
+                <p>Это свойство лежит в основе двух важнейших операций — <em>сокращения дробей</em> и <em>приведения к общему знаменателю</em>.</p>
+            </section>
+
+            <figure>
+                <img src="https://izamorfix.ru/images/matematika/arifmetika/chislitel_i_znamenatel.png" alt="Схема обыкновенной дроби: числитель, знаменатель и дробная черта">
+                <figcaption>Рисунок 1. Строение обыкновенной дроби</figcaption>
+            </figure>
+
+            <section id="rules">
+                <h2>Правила действий с дробями</h2>
+                
+                <div class="rule-card">
+                    <h3>1. Сравнение дробей</h3>
+                    <p>Если знаменатели одинаковы, больше та дробь, у которой больше числитель: $\frac{3}{7} < \frac{5}{7}$. Если знаменатели разные, приводим дроби к общему знаменателю.</p>
+                </div>
+
+                <div class="rule-card">
+                    <h3>2. Сложение и вычитание</h3>
+                    <p>Чтобы сложить или вычесть дроби с разными знаменателями, приводим их к общему знаменателю:</p>
+                    <p class="formula-block">$$\frac{a}{b} \pm \frac{c}{d} = \frac{a \cdot d \pm b \cdot c}{b \cdot d}$$</p>
+                    <p><strong>Пример:</strong> $\frac{1}{2} + \frac{1}{3} = \frac{3 + 2}{6} = \frac{5}{6}$</p>
+                </div>
+
+                <div class="rule-card">
+                    <h3>3. Умножение дробей</h3>
+                    <p>Чтобы умножить дробь на дробь, перемножаем числители и знаменатели:</p>
+                    <p class="formula-block">$$\frac{a}{b} \cdot \frac{c}{d} = \frac{a \cdot c}{b \cdot d}$$</p>
+                    <p><strong>Пример:</strong> $\frac{2}{3} \cdot \frac{4}{5} = \frac{8}{15}$</p>
+                </div>
+
+                <div class="rule-card">
+                    <h3>4. Деление дробей</h3>
+                    <p>Чтобы разделить одну дробь на другую, умножаем первую дробь на <em>обратную</em> второй:</p>
+                    <p class="formula-block">$$\frac{a}{b} : \frac{c}{d} = \frac{a}{b} \cdot \frac{d}{c} = \frac{a \cdot d}{b \cdot c}$$</p>
+                    <p><strong>Пример:</strong> $\frac{3}{4} : \frac{2}{5} = \frac{3}{4} \cdot \frac{5}{2} = \frac{15}{8} = 1\frac{7}{8}$</p>
+                </div>
+
+                <div class="rule-card">
+                    <h3>5. Основное свойство дроби</h3>
+                    <p>Если числитель и знаменатель умножить (или разделить) на одно и то же натуральное число, значение дроби не изменится:</p>
+                    <p class="formula-block">$$\frac{a}{b} = \frac{a \cdot k}{b \cdot k} = \frac{a : k}{b : k}, \quad k \ne 0$$</p>
+                </div>
+            </section>
+
+            <section id="test" class="test-section">
+                <h2>Проверь себя</h2>
+                <form action="#" method="post">
+                    <div class="form-group">
+                        <label for="name">Ваше имя:</label>
+                        <input type="text" id="name" name="student_name" placeholder="Например: Анна" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>1. Что показывает знаменатель обыкновенной дроби?</label>
+                        <div class="radio-group">
+                            <label><input type="radio" name="q1" value="part"> Сколько частей взяли</label>
+                            <label><input type="radio" name="q1" value="whole"> На сколько частей разделили целое</label>
+                            <label><input type="radio" name="q1" value="line"> Значение дробной черты</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>2. Какая дробь называется правильной?</label>
+                        <div class="radio-group">
+                            <label><input type="radio" name="q2" value="less"> Числитель меньше знаменателя</label>
+                            <label><input type="radio" name="q2" value="more"> Числитель больше знаменателя</label>
+                            <label><input type="radio" name="q2" value="equal"> Числитель равен знаменателю</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>3. Чему равно $\dfrac{1}{2} + \dfrac{1}{3}$?</label>
+                        <div class="radio-group">
+                            <label><input type="radio" name="q3" value="25"> $\dfrac{2}{5}$</label>
+                            <label><input type="radio" name="q3" value="56"> $\dfrac{5}{6}$</label>
+                            <label><input type="radio" name="q3" value="15"> $\dfrac{1}{5}$</label>
+                            <label><input type="radio" name="q3" value="23"> $\dfrac{2}{3}$</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>4. Какое действие нужно выполнить, чтобы разделить одну дробь на другую?</label>
+                        <div class="radio-group">
+                            <label><input type="radio" name="q4" value="multiply"> Умножить на обратную дробь</label>
+                            <label><input type="radio" name="q4" value="divide"> Разделить числители и знаменатели</label>
+                            <label><input type="radio" name="q4" value="subtract"> Вычесть знаменатели</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>5. Сократите дробь $\dfrac{12}{18}$</label>
+                        <div class="radio-group">
+                            <label><input type="radio" name="q5" value="23"> $\dfrac{2}{3}$</label>
+                            <label><input type="radio" name="q5" value="34"> $\dfrac{3}{4}$</label>
+                            <label><input type="radio" name="q5" value="69"> $\dfrac{6}{9}$</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>6. Что получится, если умножить дробь на обратную ей?</label>
+                        <div class="radio-group">
+                            <label><input type="radio" name="q6" value="one"> 1</label>
+                            <label><input type="radio" name="q6" value="zero"> 0</label>
+                            <label><input type="radio" name="q6" value="same"> Та же дробь</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>7. Какие темы по дробям вам интересны? (можно выбрать несколько)</label>
+                        <div class="checkbox-group">
+                            <label><input type="checkbox" name="topics" value="compare"> Сравнение дробей</label>
+                            <label><input type="checkbox" name="topics" value="add"> Сложение и вычитание</label>
+                            <label><input type="checkbox" name="topics" value="mult"> Умножение и деление</label>
+                            <label><input type="checkbox" name="topics" value="mixed"> Смешанные числа</label>
+                            <label><input type="checkbox" name="topics" value="tasks"> Текстовые задачи</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>8. Оцените, насколько хорошо вы поняли тему (от 1 до 5):</label>
+                        <div class="radio-group">
+                            <label><input type="radio" name="q8" value="1"> 1 — совсем не понял</label>
+                            <label><input type="radio" name="q8" value="2"> 2 — понял частично</label>
+                            <label><input type="radio" name="q8" value="3"> 3 — понял хорошо</label>
+                            <label><input type="radio" name="q8" value="4"> 4 — понял отлично</label>
+                            <label><input type="radio" name="q8" value="5"> 5 — могу объяснить другому</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="comment">Ваш отзыв о занятии или вопросы по теме:</label>
+                        <textarea id="comment" rows="4" placeholder="Напишите, что понравилось, что было трудным, или задайте свой вопрос..."></textarea>
+                    </div>
+                    
+                    <button type="submit">Отправить ответы</button>
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <div class="footer-content">
+                <p>Тема «Обыкновенные дроби»</p>
+                <p>© 2026 Методическая разработка урока для 5 класса</p>
+            </div>
+        </footer>
+
+    </div>
+
+</body>
+</html>
